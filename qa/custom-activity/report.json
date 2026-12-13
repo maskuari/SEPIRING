@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-13",
+  "browser": "Automated Chromium / Edge, viewport testing; no physical Android device",
+  "responsive": [
+    {
+      "width": 320,
+      "page": "activity",
+      "overflow": false,
+      "addVisible": true
+    },
+    {
+      "width": 320,
+      "page": "schedule",
+      "overflow": false,
+      "saveVisible": true
+    },
+    {
+      "width": 390,
+      "page": "activity",
+      "overflow": false,
+      "addVisible": true
+    },
+    {
+      "width": 390,
+      "page": "schedule",
+      "overflow": false,
+      "saveVisible": true
+    },
+    {
+      "width": 1440,
+      "page": "activity",
+      "overflow": false,
+      "addVisible": true
+    },
+    {
+      "width": 1440,
+      "page": "schedule",
+      "overflow": false,
+      "saveVisible": true
+    }
+  ],
+  "checks": [
+    "visible styled Atur jadwal button",
+    "one-meal plan saved and completion counter follows count",
+    "two-meal plan saved",
+    "six-meal form enables exactly six rows",
+    "custom movement creation, persistence after reload, editing and completion",
+    "custom category and notes accepted",
+    "deletion cancelled and confirmed",
+    "schedule movement draft preserves unsaved water target and meal count",
+    "custom activity reminder fires once; completed activity skipped",
+    "legacy schedule migration preserves times, durations and daily completions",
+    "empty movement states",
+    "blank activity name rejected",
+    "save schedule action visible without scrolling on mobile and desktop"
+  ],
+  "errors": []
+}

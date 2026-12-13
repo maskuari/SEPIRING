@@ -42,7 +42,7 @@
  function close(){panel.close();document.body.style.overflow=previousOverflow;launcher.setAttribute('aria-expanded','false');$('#ai-clear-confirm').hidden=true;scrollTo({top:lockedScrollY,behavior:'instant'});if(lastFocus?.isConnected)lastFocus.focus({preventScroll:true});}
  function context(){
   if(!$('#ai-context').checked)return undefined;
-  try{const d=wellnessDay();return {budget:state.budget,balance:balance(),daily:Math.round(daily()),daysLeft:planDaysLeft(),water:d.water,waterGoal:state.wellness.waterGoal,glassMl:state.wellness.glassMl,mealsDone:['breakfast','lunch','dinner'].filter(k=>d.done[k]).length,walkMinutes:state.wellness.walkMinutes};}catch{return undefined;}
+  try{const d=wellnessDay();return {budget:state.budget,balance:balance(),daily:Math.round(daily()),daysLeft:planDaysLeft(),water:d.water,waterGoal:state.wellness.waterGoal,glassMl:state.wellness.glassMl,mealsDone:state.wellness.meals.filter(m=>d.done[m.id]).length,walkMinutes:state.wellness.movements.filter(m=>d.done[m.id]).reduce((sum,m)=>sum+m.duration,0)};}catch{return undefined;}
  }
  async function ask(retry=false){
   if(busy)return;
