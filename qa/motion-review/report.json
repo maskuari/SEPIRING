@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-13",
+  "checks": [
+    {
+      "width": 320,
+      "page": "beranda",
+      "overflow": false,
+      "unfinished": 0
+    },
+    {
+      "width": 320,
+      "page": "anggaran",
+      "overflow": false,
+      "buttons": [
+        {
+          "text": "Catat pembelian",
+          "visible": true
+        },
+        {
+          "text": "Rekap",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "page": "beranda",
+      "overflow": false,
+      "unfinished": 0
+    },
+    {
+      "width": 390,
+      "page": "anggaran",
+      "overflow": false,
+      "buttons": [
+        {
+          "text": "Catat pembelian",
+          "visible": true
+        },
+        {
+          "text": "Rekap",
+          "visible": true
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "page": "beranda",
+      "overflow": false,
+      "unfinished": 0
+    },
+    {
+      "width": 1440,
+      "page": "anggaran",
+      "overflow": false,
+      "buttons": [
+        {
+          "text": "Catat pembelian",
+          "visible": true
+        },
+        {
+          "text": "Rekap",
+          "visible": true
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "verified": [
+    "staggered vertical reveals",
+    "fixed actions stay anchored",
+    "recipe tab cascade",
+    "activity tab cascade",
+    "rapid navigation cancels stale motion",
+    "reduced motion respected",
+    "scroll reveal"
+  ]
+}

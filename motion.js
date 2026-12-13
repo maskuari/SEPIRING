@@ -1,8 +1,10 @@
 'use strict';
-// Small, interruptible animations. Navigation and form logic never wait for motion.
+// Layered reveals: keep the page frame still and bring content into view in sequence.
 window.SepiringMotion = (() => {
   const preference = window.matchMedia('(prefers-reduced-motion: reduce)');
-  const easing = 'cubic-bezier(.22,.8,.25,1)';
+  const easing = 'cubic-bezier(.16,1,.3,1)';
+  let revealObserver = null;
+  let activityTab = null;
   const running = new Set();
   const feedbackAnimations = new WeakMap();
   let direction = 'forward';
@@ -18,33 +20,84 @@ window.SepiringMotion = (() => {
     return animation;
   }
   function clearPageAnimations() {
+    revealObserver?.disconnect();
+    revealObserver = null;
     for (const animation of running) {if (animation !== dialogAnimation) animation.cancel();}
     running.clear();
   }
+  const revealSelector = [
+    '.screen-header', '.home-brand', '.greeting', '.balance', '.card',
+    '.recipe-intro', '.profile-card', '.wellness-hero', '.wellness-stats > div',
+    '.activity-shortcuts', '.section-heading', '.settings-row', '.detail-rows > div',
+    '.detail-media', '.detail-info > h2', '.detail-info > .price', '.detail-section',
+    '.recipe-overview > *', '.recipe-tabs', '.recipe-panel-heading', '.recipe-panel-intro',
+    '.cooking-tools', '.step-cards > li', '.ingredient-checklist > label',
+    '.ingredients-total', '.filter-fields > section', '.search-row', '.chips',
+    '.transaction', '.schedule-item', '.home-reminder', '.result-message',
+    '.hero-copy > *', '.hero-visual', '.flow-intro > *', '.flow-panel > section > *',
+    '.setup-done > *', '.budget-form-page > *', '.page-actions',
+    'form > label', 'form > input', 'form > select', 'form > textarea',
+    '.expense-amount', '.purchase-fields', '.recap-mode-tabs', '.recap-stat-grid > *'
+  ].join(',');
+
+  // Never transform ancestors of fixed actions or sticky tabs: those must stay anchored.
+  function canLift(element) {
+    return !['fixed', 'sticky'].includes(getComputedStyle(element).position) &&
+      !element.querySelector('.mobile-action-dock, .recipe-tabs');
+  }
+  function entrance(element, delay = 0, compact = false) {
+    const lift = canLift(element);
+    return animate(element, lift ? [
+      {opacity: 0, transform: 'translate3d(0,' + (compact ? 10 : 22) + 'px,0) scale(.985)'},
+      {opacity: 1, transform: 'translate3d(0,0,0) scale(1)'}
+    ] : [{opacity: 0}, {opacity: 1}], {
+      duration: compact ? 460 : 680, delay, fill: 'backwards'
+    });
+  }
+  function reveal(scope, compact = false) {
+    if (!scope || preference.matches) return;
+    const candidates = [...scope.querySelectorAll(revealSelector)].filter(element =>
+      !element.closest('[hidden]') && element.getClientRects().length &&
+      getComputedStyle(element).visibility !== 'hidden');
+    const selected = new Set(candidates);
+    const blocks = candidates.filter(element => {
+      for (let parent = element.parentElement; parent && parent !== scope; parent = parent.parentElement) {
+        if (selected.has(parent)) return false;
+      }
+      return true;
+    });
+    let index = 0;
+    const belowFold = [];
+    blocks.forEach(element => {
+      const rect = element.getBoundingClientRect();
+      if (rect.bottom <= 0) return;
+      if (rect.top < innerHeight - 12 || element.matches('.page-actions')) {
+        const delay = element.matches('.page-actions') ? 65 : Math.min(index++ * 65, 390);
+        entrance(element, delay, compact);
+      } else belowFold.push(element);
+    });
+    if (!belowFold.length || !('IntersectionObserver' in window)) return;
+    if (!revealObserver) revealObserver = new IntersectionObserver((entries, observer) => {
+      let order = 0;
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        observer.unobserve(entry.target);
+        entrance(entry.target, order++ * 60, true);
+      }
+    }, {threshold: 0.08});
+    belowFold.forEach(element => revealObserver.observe(element));
+  }
   function page(previous, next) {
     clearPageAnimations();
-    const changed = previous !== next;
     const content = document.querySelector('#app > :first-child');
-    if (changed && content) {
-      const nested = next.includes('/') || previous.includes('/');
-      const x = nested ? (direction === 'back' ? -12 : 14) : 0;
-      const fixedActions = matchMedia('(max-width:767px)').matches && content.querySelector('.mobile-action-dock');
-      animate(content, fixedActions ? [{opacity:0},{opacity:1}] : [
-        {opacity: 0, transform: 'translate3d(' + x + 'px,8px,0)'},
-        {opacity: 1, transform: 'translate3d(0,0,0)'}
-      ], {duration: 260});
-      const cards = document.querySelectorAll('#app .menu-list > *, #app .transaction-list > *, #app .notification-list > *, #app .achievement-list > *');
-      [...cards].slice(0, 6).forEach((card, index) => {
-        animate(card, [
-          {opacity: 0, transform: 'translate3d(0,8px,0)'},
-          {opacity: 1, transform: 'translate3d(0,0,0)'}
-        ], {duration: 240, delay: 35 + index * 32, fill: 'backwards'});
-      });
-    }
+    const selectedTab = document.querySelector('[data-activity-view][aria-selected="true"]')?.dataset.activityView;
+    if (previous !== next) reveal(content);
+    else if (selectedTab && activityTab !== selectedTab) reveal(document.querySelector('#activity-panel'), true);
+    activityTab = selectedTab;
     const bar = document.querySelector('#app .progress > span');
     if (bar) {
       const current = Number.parseFloat(bar.style.width) || 0;
-      animate(bar, [{width: (previousProgress ?? 0) + '%'}, {width: current + '%'}], {duration: 520});
+      animate(bar, [{width: (previousProgress ?? 0) + '%'}, {width: current + '%'}], {duration: 850, delay: 100});
       previousProgress = current;
     }
     direction = 'forward';
@@ -54,9 +107,9 @@ window.SepiringMotion = (() => {
     dialogVersion++;
     dialogAnimation?.cancel();
     dialogAnimation = animate(dialog, [
-      {opacity: 0, transform: 'translate3d(0,14px,0) scale(.98)'},
+      {opacity: 0, transform: 'translate3d(0,24px,0) scale(.955)'},
       {opacity: 1, transform: 'translate3d(0,0,0) scale(1)'}
-    ], {duration: 220});
+    ], {duration: 460});
   }
   function dialogClose(dialog) {
     if (!dialog.open) return;
@@ -100,5 +153,5 @@ window.SepiringMotion = (() => {
       document.querySelectorAll('.tap-ripple').forEach(ripple => ripple.remove());
     }
   });
-  return {page, dialogOpen, dialogClose, feedback, isBack() {return direction === 'back';}, setDirection(value) {direction = value;}};
+  return {page, reveal, dialogOpen, dialogClose, feedback, isBack() {return direction === 'back';}, setDirection(value) {direction = value;}};
 })();

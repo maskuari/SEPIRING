@@ -3,7 +3,7 @@
 .ai-launcher svg{width:21px;height:21px}.ai-launcher>span{font-size:10px;white-space:nowrap}
 .ai-launcher:focus-visible,.ai-chat button:focus-visible,.ai-chat textarea:focus-visible{outline:3px solid #78bf98;outline-offset:3px}
 .ai-chat{position:fixed;inset:auto 12px 84px auto;margin:0;width:min(420px,calc(100vw - 24px));max-width:none;height:min(640px,calc(var(--ai-vh,100dvh) - var(--ai-room,110px)));max-height:none;padding:0;border:1px solid #d8e8dc;border-radius:22px;background:#f6fbf7;color:#154932;box-shadow:0 20px 80px #092c3440;overflow:hidden}
-.ai-chat[open]{display:flex;flex-direction:column;animation:ai-open 230ms cubic-bezier(.2,.8,.2,1)}
+.ai-chat[open]{display:flex;flex-direction:column;animation:ai-open 460ms cubic-bezier(.16,1,.3,1)}
 .ai-chat::backdrop{background:#103b2c4d;backdrop-filter:blur(3px)}
 .ai-chat button,.ai-chat input,.ai-chat textarea{font-family:inherit}
 .ai-chat-header{display:flex;align-items:center;gap:10px;padding:15px 16px;background:#fff;border-bottom:1px solid #e2ece5;flex-shrink:0}
@@ -22,7 +22,7 @@
 .ai-suggestions>button:first-child>span{font-size:10px}
 .ai-welcome .ai-welcome-note{font-size:9px!important;margin-top:15px!important}
 #ai-messages{display:flex;flex-direction:column;gap:16px}
-.ai-message{max-width:92%;align-self:flex-start;min-width:0;animation:ai-message-in 180ms ease-out}
+.ai-message{max-width:92%;align-self:flex-start;min-width:0;animation:ai-message-in 340ms cubic-bezier(.16,1,.3,1)}
 .ai-message.user{align-self:flex-end}.ai-message-name{display:block;font-size:8px;font-weight:600;color:#84a08c;margin:0 3px 5px}
 .ai-message.user .ai-message-name{text-align:right}
 .ai-message>p{padding:12px 14px;border-radius:15px 15px 15px 4px;background:#fff;border:1px solid #deebe2;font-size:12px;line-height:1.85;white-space:pre-wrap;overflow-wrap:anywhere}
@@ -53,7 +53,7 @@
 @media(min-width:768px){.ai-launcher{right:24px;min-height:50px;padding:11px 17px}.ai-launcher>span{font-size:12px}.ai-chat{right:24px;bottom:86px}.ai-chat-header{padding:17px}.ai-feed{padding:24px 19px}.ai-message>p{font-size:13px}.ai-welcome h3{font-size:23px}.ai-welcome>p:not(.ai-eyebrow){font-size:12px}.ai-suggestions>button{font-size:11px}}
 @media(hover:hover){.ai-launcher:hover{transform:translateY(-2px);box-shadow:0 9px 23px #114a3b45}.ai-suggestions>button:hover{border-color:#80b693;background:#eef8f0}.ai-icon-button:not(:disabled):hover{background:#edf5ef;color:#266a47}}
 @supports(-webkit-touch-callout:none){#ai-input{font-size:16px}}
-@keyframes ai-open{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes ai-open{from{opacity:0;transform:translateY(24px) scale(.955)}to{opacity:1;transform:none}}
 @keyframes ai-message-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @keyframes ai-dot{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-4px);opacity:1}}
 @media(prefers-reduced-motion:reduce){.ai-chat[open],.ai-message,.ai-typing>span{animation:none}.ai-launcher,.ai-suggestions>button{transition:none}}
