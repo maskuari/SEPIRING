@@ -1,0 +1,2345 @@
+{
+  "date": "2026-12-13",
+  "browser": "Microsoft Edge otomatis; viewport seluler dan sentuhan, bukan Android fisik",
+  "layoutReview": [
+    {
+      "width": 320,
+      "height": 568,
+      "route": "mulai",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "atur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "selesai",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "beranda",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "cari",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "filter",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "hasil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "menu/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "mitra/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "resep",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "resep/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "resep/pecel",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "resep/ayam",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "anggaran",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "catat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "saldo",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "riwayat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "rekap",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "rencana",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "aktivitas",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "jadwal",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "pencapaian",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "profil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "edit-profil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "preferensi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "notifikasi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "pengingat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "privasi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "bantuan",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "mulai",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "atur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "selesai",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "beranda",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "cari",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "filter",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "hasil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "menu/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "mitra/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "resep",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "resep/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "resep/pecel",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "resep/ayam",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "anggaran",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "catat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "saldo",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "riwayat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "rekap",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "rencana",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "aktivitas",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "jadwal",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "pencapaian",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "profil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "edit-profil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "preferensi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "notifikasi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "pengingat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "privasi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "bantuan",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "mulai",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "atur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "selesai",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "beranda",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "cari",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "filter",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "hasil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "menu/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "mitra/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "resep",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "resep/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "resep/pecel",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "resep/ayam",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "anggaran",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "catat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "saldo",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "riwayat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "rekap",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "rencana",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "aktivitas",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "jadwal",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "pencapaian",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "profil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "edit-profil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "preferensi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "notifikasi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "pengingat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "privasi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "bantuan",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "mulai",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "atur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "selesai",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "beranda",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "cari",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "filter",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "hasil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "menu/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "mitra/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "resep",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "resep/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "resep/pecel",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "resep/ayam",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "anggaran",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "catat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "saldo",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "riwayat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "rekap",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "rencana",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "aktivitas",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "jadwal",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "pencapaian",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "profil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "edit-profil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "preferensi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "notifikasi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "pengingat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "privasi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "bantuan",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "mulai",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "atur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "selesai",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "beranda",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "cari",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "filter",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "hasil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "menu/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "mitra/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "resep",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "resep/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "resep/pecel",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "resep/ayam",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "anggaran",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "catat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "saldo",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "riwayat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "rekap",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "rencana",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "aktivitas",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "jadwal",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "pencapaian",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "profil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "edit-profil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "preferensi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "notifikasi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "pengingat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "privasi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "bantuan",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "mulai",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "atur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "selesai",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "beranda",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "cari",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "filter",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "hasil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "menu/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "mitra/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "resep",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "resep/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "resep/pecel",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "resep/ayam",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "anggaran",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "catat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "saldo",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "riwayat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "rekap",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "rencana",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "aktivitas",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "jadwal",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "pencapaian",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "profil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "edit-profil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "preferensi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "notifikasi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "pengingat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "privasi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "bantuan",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "mulai",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "atur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "selesai",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "beranda",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "cari",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "filter",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "hasil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "menu/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "mitra/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "resep",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "resep/telur",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "resep/pecel",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "resep/ayam",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "anggaran",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "catat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "saldo",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "riwayat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "rekap",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "rencana",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "aktivitas",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "jadwal",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "pencapaian",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "profil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "edit-profil",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "preferensi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "notifikasi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "pengingat",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "privasi",
+      "overflow": false,
+      "broken": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "bantuan",
+      "overflow": false,
+      "broken": 0
+    }
+  ],
+  "navAudit": [
+    {
+      "width": 320,
+      "height": 568,
+      "route": "atur",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 497,
+      "bottom": 568,
+      "availableBottom": 568,
+      "visible": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "selesai",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 497,
+      "bottom": 568,
+      "availableBottom": 568,
+      "visible": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "beranda",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 340.484375,
+      "bottom": 407.484375,
+      "availableBottom": 496,
+      "visible": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "filter",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 425,
+      "bottom": 496,
+      "availableBottom": 496,
+      "visible": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "menu/telur",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 425,
+      "bottom": 496,
+      "availableBottom": 496,
+      "visible": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "resep/telur",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 431.09375,
+      "bottom": 486.09375,
+      "availableBottom": 496,
+      "visible": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "anggaran",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 422.40625,
+      "bottom": 496,
+      "availableBottom": 496,
+      "visible": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "catat",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 425,
+      "bottom": 496,
+      "availableBottom": 496,
+      "visible": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "saldo",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 422.40625,
+      "bottom": 496,
+      "availableBottom": 496,
+      "visible": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "rencana",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 425,
+      "bottom": 496,
+      "availableBottom": 496,
+      "visible": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "aktivitas",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 139.1875,
+      "bottom": 224.1875,
+      "availableBottom": 496,
+      "visible": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "jadwal",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 425,
+      "bottom": 496,
+      "availableBottom": 496,
+      "visible": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "edit-profil",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 425,
+      "bottom": 496,
+      "availableBottom": 496,
+      "visible": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "preferensi",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 425,
+      "bottom": 496,
+      "availableBottom": 496,
+      "visible": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "pengingat",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 425,
+      "bottom": 496,
+      "availableBottom": 496,
+      "visible": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "atur",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 569,
+      "bottom": 640,
+      "availableBottom": 640,
+      "visible": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "selesai",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 569,
+      "bottom": 640,
+      "availableBottom": 640,
+      "visible": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "beranda",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 344.734375,
+      "bottom": 411.734375,
+      "availableBottom": 568,
+      "visible": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "filter",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 497,
+      "bottom": 568,
+      "availableBottom": 568,
+      "visible": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "menu/telur",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 497,
+      "bottom": 568,
+      "availableBottom": 568,
+      "visible": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "resep/telur",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 440.9375,
+      "bottom": 495.9375,
+      "availableBottom": 568,
+      "visible": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "anggaran",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 497,
+      "bottom": 568,
+      "availableBottom": 568,
+      "visible": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "catat",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 497,
+      "bottom": 568,
+      "availableBottom": 568,
+      "visible": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "saldo",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 497,
+      "bottom": 568,
+      "availableBottom": 568,
+      "visible": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "rencana",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 497,
+      "bottom": 568,
+      "availableBottom": 568,
+      "visible": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "aktivitas",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 141.796875,
+      "bottom": 232.796875,
+      "availableBottom": 568,
+      "visible": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "jadwal",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 497,
+      "bottom": 568,
+      "availableBottom": 568,
+      "visible": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "edit-profil",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 497,
+      "bottom": 568,
+      "availableBottom": 568,
+      "visible": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "preferensi",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 497,
+      "bottom": 568,
+      "availableBottom": 568,
+      "visible": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "pengingat",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 497,
+      "bottom": 568,
+      "availableBottom": 568,
+      "visible": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "atur",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 741,
+      "bottom": 812,
+      "availableBottom": 812,
+      "visible": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "selesai",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 741,
+      "bottom": 812,
+      "availableBottom": 812,
+      "visible": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "beranda",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 348.234375,
+      "bottom": 415.234375,
+      "availableBottom": 740,
+      "visible": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "filter",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 669,
+      "bottom": 740,
+      "availableBottom": 740,
+      "visible": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "menu/telur",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 669,
+      "bottom": 740,
+      "availableBottom": 740,
+      "visible": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "resep/telur",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 432.03125,
+      "bottom": 487.03125,
+      "availableBottom": 740,
+      "visible": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "anggaran",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 669,
+      "bottom": 740,
+      "availableBottom": 740,
+      "visible": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "catat",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 669,
+      "bottom": 740,
+      "availableBottom": 740,
+      "visible": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "saldo",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 669,
+      "bottom": 740,
+      "availableBottom": 740,
+      "visible": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "rencana",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 669,
+      "bottom": 740,
+      "availableBottom": 740,
+      "visible": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "aktivitas",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 141.796875,
+      "bottom": 232.796875,
+      "availableBottom": 740,
+      "visible": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "jadwal",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 669,
+      "bottom": 740,
+      "availableBottom": 740,
+      "visible": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "edit-profil",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 669,
+      "bottom": 740,
+      "availableBottom": 740,
+      "visible": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "preferensi",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 669,
+      "bottom": 740,
+      "availableBottom": 740,
+      "visible": true
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "route": "pengingat",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 669,
+      "bottom": 740,
+      "availableBottom": 740,
+      "visible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "atur",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 773,
+      "bottom": 844,
+      "availableBottom": 844,
+      "visible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "selesai",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 773,
+      "bottom": 844,
+      "availableBottom": 844,
+      "visible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "beranda",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 351.6875,
+      "bottom": 418.6875,
+      "availableBottom": 772,
+      "visible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "filter",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 701,
+      "bottom": 772,
+      "availableBottom": 772,
+      "visible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "menu/telur",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 701,
+      "bottom": 772,
+      "availableBottom": 772,
+      "visible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "resep/telur",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 438.28125,
+      "bottom": 493.28125,
+      "availableBottom": 772,
+      "visible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "anggaran",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 701,
+      "bottom": 772,
+      "availableBottom": 772,
+      "visible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "catat",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 701,
+      "bottom": 772,
+      "availableBottom": 772,
+      "visible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "saldo",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 701,
+      "bottom": 772,
+      "availableBottom": 772,
+      "visible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "rencana",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 701,
+      "bottom": 772,
+      "availableBottom": 772,
+      "visible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "aktivitas",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 141.796875,
+      "bottom": 232.796875,
+      "availableBottom": 772,
+      "visible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "jadwal",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 701,
+      "bottom": 772,
+      "availableBottom": 772,
+      "visible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "edit-profil",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 701,
+      "bottom": 772,
+      "availableBottom": 772,
+      "visible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "preferensi",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 701,
+      "bottom": 772,
+      "availableBottom": 772,
+      "visible": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "pengingat",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 701,
+      "bottom": 772,
+      "availableBottom": 772,
+      "visible": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "atur",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 844,
+      "bottom": 915,
+      "availableBottom": 915,
+      "visible": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "selesai",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 844,
+      "bottom": 915,
+      "availableBottom": 915,
+      "visible": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "beranda",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 354.765625,
+      "bottom": 421.765625,
+      "availableBottom": 843,
+      "visible": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "filter",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 772,
+      "bottom": 843,
+      "availableBottom": 843,
+      "visible": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "menu/telur",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 772,
+      "bottom": 843,
+      "availableBottom": 843,
+      "visible": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "resep/telur",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 447.4375,
+      "bottom": 502.4375,
+      "availableBottom": 843,
+      "visible": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "anggaran",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 772,
+      "bottom": 843,
+      "availableBottom": 843,
+      "visible": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "catat",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 772,
+      "bottom": 843,
+      "availableBottom": 843,
+      "visible": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "saldo",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 772,
+      "bottom": 843,
+      "availableBottom": 843,
+      "visible": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "rencana",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 772,
+      "bottom": 843,
+      "availableBottom": 843,
+      "visible": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "aktivitas",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 141.796875,
+      "bottom": 232.796875,
+      "availableBottom": 843,
+      "visible": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "jadwal",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 772,
+      "bottom": 843,
+      "availableBottom": 843,
+      "visible": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "edit-profil",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 772,
+      "bottom": 843,
+      "availableBottom": 843,
+      "visible": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "preferensi",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 772,
+      "bottom": 843,
+      "availableBottom": 843,
+      "visible": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "pengingat",
+      "overflow": false,
+      "broken": 0,
+      "found": true,
+      "top": 772,
+      "bottom": 843,
+      "availableBottom": 843,
+      "visible": true
+    }
+  ],
+  "scenarios": [
+    "Anggaran: tombol tetap terlihat saat digulir",
+    "Catat dari tombol tetap memperbarui saldo",
+    "Shortcut minum menyimpan jumlah gelas",
+    "Shortcut gerak dan navigasi keyboard",
+    "Status makan tetap tersimpan saat pindah kategori",
+    "Check-in tetap sinkron dengan beranda",
+    "Simpan jadwal dari tombol tetap"
+  ],
+  "errors": [],
+  "notes": [
+    "Tombol utama dicek utuh di viewport awal, di atas navigasi bawah.",
+    "Konten rinci tetap dapat digulir; tidak semua isi halaman harus muat dalam satu layar.",
+    "Aktivitas: Makan / Minum / Gerak menukar panel di halaman yang sama. Check-in tetap inline.",
+    "Aksi utama tetap pada layar HP, dengan ruang bawah yang mengikuti tinggi tombol. Desktop memakai aksi dekat kartu ringkasan."
+  ]
+}

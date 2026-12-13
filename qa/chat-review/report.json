@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-13",
+  "browser": "Microsoft Edge otomatis, viewport dan sentuhan; bukan Android fisik",
+  "apiTests": [
+    "Tanpa key: readiness false dan 503 tanpa memanggil provider",
+    "Validasi JSON, role, ukuran, dan same-origin sebelum provider",
+    "Payload API memakai instruksi server, model, store:false, dan ringkasan numerik saja",
+    "Error provider tidak membocorkan respons mentah atau key",
+    "Rate limit provider dan timeout diterjemahkan",
+    "Jawaban kosong dan refusal ditangani",
+    "Batas 8 permintaan per menit per klien dan reset jendela"
+  ],
+  "browserTests": [
+    "Pertanyaan cepat mengisi kolom pesan",
+    "Indikator mengetik dan batal tersedia",
+    "Data aplikasi tidak terkirim tanpa persetujuan",
+    "Jawaban dirender sebagai teks aman",
+    "Ringkasan terbatas hanya dikirim saat dipilih",
+    "Percakapan lanjutan mempertahankan konteks pesan",
+    "Menutup pop-up mempertahankan percakapan",
+    "Coba lagi tidak menggandakan pesan",
+    "Percakapan dapat dihapus",
+    "Permintaan dapat dibatalkan",
+    "Escape menutup chat",
+    "Fokus kembali ke tombol chat"
+  ],
+  "layout": [
+    {
+      "width": 320,
+      "height": 568,
+      "route": "beranda",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "anggaran",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "aktivitas",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "catat",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "atur",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "resep/telur",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "chat-open",
+      "panelWithinViewport": true,
+      "inputWithinPanel": true,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "beranda",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "anggaran",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "aktivitas",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "catat",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "atur",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "resep/telur",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "chat-open",
+      "panelWithinViewport": true,
+      "inputWithinPanel": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "beranda",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "anggaran",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "aktivitas",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "catat",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "atur",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "resep/telur",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "chat-open",
+      "panelWithinViewport": true,
+      "inputWithinPanel": true,
+      "overflow": false
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "beranda",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "anggaran",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "aktivitas",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "catat",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "atur",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "resep/telur",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "chat-open",
+      "panelWithinViewport": true,
+      "inputWithinPanel": true,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "beranda",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "anggaran",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "aktivitas",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "catat",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "atur",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "resep/telur",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "route": "chat-open",
+      "panelWithinViewport": true,
+      "inputWithinPanel": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "beranda",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "anggaran",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "aktivitas",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "catat",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "atur",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "resep/telur",
+      "launcherVisible": true,
+      "noDockOverlap": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "route": "chat-open",
+      "panelWithinViewport": true,
+      "inputWithinPanel": true,
+      "overflow": false
+    }
+  ],
+  "transitionChecks": [
+    {
+      "width": 320,
+      "height": 568,
+      "route": "anggaran",
+      "noOverlap": true,
+      "actionInViewport": true,
+      "chatInViewport": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "catat",
+      "noOverlap": true,
+      "actionInViewport": true,
+      "chatInViewport": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "route": "atur",
+      "noOverlap": true,
+      "actionInViewport": true,
+      "chatInViewport": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "anggaran",
+      "noOverlap": true,
+      "actionInViewport": true,
+      "chatInViewport": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "catat",
+      "noOverlap": true,
+      "actionInViewport": true,
+      "chatInViewport": true
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "route": "atur",
+      "noOverlap": true,
+      "actionInViewport": true,
+      "chatInViewport": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "anggaran",
+      "noOverlap": true,
+      "actionInViewport": true,
+      "chatInViewport": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "catat",
+      "noOverlap": true,
+      "actionInViewport": true,
+      "chatInViewport": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "route": "atur",
+      "noOverlap": true,
+      "actionInViewport": true,
+      "chatInViewport": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "anggaran",
+      "noOverlap": true,
+      "actionInViewport": true,
+      "chatInViewport": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "catat",
+      "noOverlap": true,
+      "actionInViewport": true,
+      "chatInViewport": true
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "route": "atur",
+      "noOverlap": true,
+      "actionInViewport": true,
+      "chatInViewport": true
+    }
+  ],
+  "protectedPaths": [
+    {
+      "path": "/.env",
+      "status": 404
+    },
+    {
+      "path": "/.env.example",
+      "status": 404
+    },
+    {
+      "path": "/server/chat-service.mjs",
+      "status": 404
+    },
+    {
+      "path": "/netlify/functions/chat.mjs",
+      "status": 404
+    }
+  ],
+  "errors": [],
+  "liveAI": {
+    "tested": false,
+    "reason": "Tidak ada API key pada server uji. Pengujian sukses memakai respons provider tiruan, bukan panggilan AI berbayar."
+  },
+  "deployment": {
+    "prepared": "Netlify Functions dan server Node.js lokal",
+    "deployed": false
+  }
+}

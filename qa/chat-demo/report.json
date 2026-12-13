@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-13",
+  "mode": "JSON demo lokal, bukan AI live",
+  "topics": 30,
+  "logicTests": [
+    "Katalog valid dengan topik unik dan prompt lengkap",
+    "Topik: Halo!",
+    "Topik: haiii",
+    "Topik: Assalamualaikum",
+    "Topik: terima kasih ya",
+    "Topik: kamu AI beneran?",
+    "Topik: Bagaimana mencatat pengeluaran?",
+    "Topik: Bagaimana mengedit transaksi?",
+    "Topik: Bagaimana melihat rekap?",
+    "Topik: Ada ide menu hemat untuk anak kos?",
+    "Topik: mau masak sendiri",
+    "Topik: menu tanpa daging",
+    "Topik: belanja bahan apa?",
+    "Topik: Aku lupa makan",
+    "Topik: Sarapan apa?",
+    "Topik: Sudah minum berapa?",
+    "Topik: Mau jalan santai",
+    "Topik: Bagaimana melakukan peregangan?",
+    "Topik: Bantu susun rutinitas saat kuliah",
+    "Topik: Bagaimana mengatur pengingat?",
+    "Topik: Cara check-in suasana hati?",
+    "Topik: Aku sedang capek dan stres",
+    "Topik: Sering begadang",
+    "Topik: Bagaimana mengatur preferensi makanan?",
+    "Topik: Bagaimana lihat lokasi mitra?",
+    "Topik: uang habis",
+    "Topik: hari ini cerah",
+    "Topik: siapa juara bola?",
+    "Nominal rb, ribu, titik, desimal juta menghasilkan hitungan yang benar",
+    "Percakapan lanjut: dana dulu lalu hari",
+    "Percakapan lanjut: durasi dulu lalu dana",
+    "Anggaran dan durasi di luar batas ditolak",
+    "Ringkasan saldo hanya digunakan jika diberikan",
+    "Pertanyaan kesehatan tetap mendapat batasan demo meskipun ada nominal",
+    "Variasi jawaban dapat diminta dengan yang lain",
+    "Teks berbahaya tidak dieksekusi oleh mesin pencocokan",
+    "Semua jawaban yang terisi tidak menyisakan placeholder"
+  ],
+  "browserTests": [
+    "Mode demo ditampilkan jelas",
+    "Percakapan menanyakan durasi",
+    "Hitung anggaran dari percakapan lanjutan",
+    "Jawaban navigasi sesuai aplikasi",
+    "Pertanyaan tidak dikenal mendapat respons jujur",
+    "Ringkasan saldo dapat digunakan secara lokal",
+    "Pertanyaan cepat berasal dari katalog JSON",
+    "Pertanyaan cepat menghasilkan jawaban otomatis",
+    "Batal dan coba lagi tidak menggandakan pesan",
+    "Percakapan bertahan saat chat ditutup",
+    "Jawaban tetap berjalan saat browser offline setelah halaman dimuat",
+    "Chat bekerja saat index.html dibuka langsung",
+    "Tidak ada panggilan endpoint API",
+    "Simulasi anggaran pada layar 320 piksel",
+    "Awal jawaban panjang langsung terlihat",
+    "Paket dist menjawab otomatis dari JSON"
+  ],
+  "layoutAudit": [
+    {
+      "width": 320,
+      "height": 568,
+      "dialogFits": true,
+      "inputFits": true,
+      "overflow": false
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "dialogFits": true,
+      "inputFits": true,
+      "overflow": false
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "dialogFits": true,
+      "inputFits": true,
+      "overflow": false
+    },
+    {
+      "width": 412,
+      "height": 915,
+      "dialogFits": true,
+      "inputFits": true,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "dialogFits": true,
+      "inputFits": true,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "dialogFits": true,
+      "inputFits": true,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "apiCalls": [],
+  "notes": [
+    "Seluruh jawaban memakai katalog chat-demo.json dan perhitungan lokal.",
+    "Diuji tanpa internet setelah halaman dimuat, serta membuka index.html melalui file://.",
+    "Tidak ada API key atau backend AI yang dibutuhkan untuk demo."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "sepiring-demo",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node dev-server.mjs",
+    "build": "node build.mjs",
+    "test": "node tests/chat-demo.test.mjs",
+    "test:api": "node tests/chat.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
