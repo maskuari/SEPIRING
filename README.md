@@ -16,7 +16,7 @@ Jalankan **npm run build**, lalu unggah **isi folder dist/** ke hosting statis, 
 
 ## Tanya AI — demo JSON
 
-Tombol kecil di kanan bawah membuka chat dengan 30 topik jawaban otomatis dari **chat-demo.json**. Tersedia sapaan, ide menu, panduan fitur, serta simulasi anggaran dengan percakapan lanjutan. Respons dibuat lokal dan ditandai Mode demo. Pertanyaan cepat, indikator menunggu, batal, coba lagi, dan hapus percakapan tetap tersedia. Ringkasan aplikasi hanya dipakai jika checkbox diaktifkan dan tidak dikirim ke luar.
+Tombol kecil di kanan bawah membuka chat dengan 30 topik jawaban otomatis dari **chat-demo.json**. Tersedia sapaan, ide menu, panduan fitur, serta simulasi anggaran dengan percakapan lanjutan. Respons dibuat lokal; tampilan chat menggunakan nama SEPIRING dan petunjuk percakapan tanpa label teknis. Pertanyaan cepat, indikator menunggu, batal, coba lagi, dan hapus percakapan tetap tersedia. Ringkasan aplikasi hanya dipakai jika checkbox diaktifkan dan tidak dikirim ke luar.
 
 Chat bekerja lewat hosting statis dan saat index.html dibuka langsung. Setelah halaman dimuat, chat juga dapat menjawab tanpa internet. Edit JSON lalu jalankan npm run build untuk memperbarui data bawaan dan dist/. Petunjuk lengkap ada di **AI-SETUP.md**.
 

@@ -1,6 +1,6 @@
 'use strict';
 // build.mjs replaces this version with a content hash for each release.
-const CACHE = 'sepiring-shell-3eb21d248ea019b6';
+const CACHE = 'sepiring-shell-70a7d350015354c3';
 const FILES = [
   "./",
   "index.html",

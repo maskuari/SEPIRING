@@ -4,8 +4,8 @@
   "locale": "id-ID",
   "welcome": {
     "title": "Halo, mau dibantu apa?",
-    "description": "Aku bisa bantu simulasi uang makan, ide menu hemat, dan rutinitas harianmu.",
-    "note": "Pilih contoh pertanyaan atau ketik pesanmu sendiri."
+    "description": "Aku bisa bantu mengatur uang makan, mencari ide menu hemat, dan merapikan rutinitas harianmu.",
+    "note": "Pilih topik atau ketik pesanmu sendiri."
   },
   "quickPrompts": [
     {
@@ -32,12 +32,12 @@
   "flows": {
     "budgetAskAmount": "Boleh! Kamu ingin mengatur uang makan untuk {days} hari. Berapa dana yang tersedia?\n\nContoh: “Rp200.000” atau “150 ribu”.",
     "budgetAskDays": "Oke, dananya {amount}. Mau dipakai untuk berapa hari?\n\nContoh: “7 hari”, “seminggu”, atau “30 hari”.",
-    "budgetResult": "Kalau {amount} dibagi {days} hari, batas rata-ratanya {daily} per hari, atau sekitar {meal} per waktu makan jika dibagi tiga.\n\nIni simulasi pembagian dana, bukan harga menu sebenarnya. Kamu bisa menggeser pembagiannya antarwaktu makan sesuai kebutuhan. Tetap usahakan makan teratur.\n\nBuka Anggaran → Ubah anggaran untuk menerapkannya. Chat demo ini belum mengubah saldomu.",
+    "budgetResult": "Kalau {amount} dibagi {days} hari, batas rata-ratanya {daily} per hari, atau sekitar {meal} per waktu makan jika dibagi tiga.\n\nIni simulasi pembagian dana, bukan harga menu sebenarnya. Kamu bisa menggeser pembagiannya antarwaktu makan sesuai kebutuhan. Tetap usahakan makan teratur.\n\nBuka Anggaran → Ubah anggaran untuk menerapkannya. Simpan perubahan melalui halaman Anggaran untuk memperbarui saldomu.",
     "budgetUsingContext": "Aku memakai sisa anggaran yang kamu izinkan: {amount}.\n\n",
     "budgetInvalid": "Untuk simulasi ini, isi dana Rp1–Rp1.000.000.000 dan durasi 1–365 hari. Contoh: “200 ribu untuk 7 hari”.",
-    "balance": "Dari ringkasan aplikasimu:\n• Sisa uang makan: {balance}\n• Sisa hari: {daysLeft}\n• Batas rata-rata: {daily} per hari\n\nKamu bisa membuka Anggaran untuk melihat rinciannya. Angka ini dibaca dari data demo di perangkatmu.",
+    "balance": "Dari ringkasan aplikasimu:\n• Sisa uang makan: {balance}\n• Sisa hari: {daysLeft}\n• Batas rata-rata: {daily} per hari\n\nKamu bisa membuka Anggaran untuk melihat rinciannya. Angka ini dibaca dari catatan di perangkatmu.",
     "waterContext": "Di catatan hari ini, kamu sudah mencatat {water} dari target pribadi {waterGoal} gelas ({glassMl} ml per gelas).\n\n",
-    "fallback": "Aku belum punya contoh jawaban untuk pertanyaan itu. Untuk demo ini, aku bisa membantu soal uang makan, menu sederhana, minum, dan rutinitas mahasiswa.\n\nCoba: “Halo”, “200 ribu untuk seminggu”, “Ide menu hemat”, atau “Bagaimana mencatat pengeluaran?”."
+    "fallback": "Aku belum menemukan jawaban yang sesuai untuk pertanyaan itu. Aku bisa membantu soal uang makan, menu sederhana, minum, dan rutinitas mahasiswa.\n\nCoba: “Halo”, “200 ribu untuk seminggu”, “Ide menu hemat”, atau “Bagaimana mencatat pengeluaran?”."
   },
   "durationWords": {
     "seminggu": 7,
@@ -70,7 +70,7 @@
         "keracunan"
       ],
       "responses": [
-        "Untuk keluhan kesehatan, chat demo ini tidak bisa memeriksa atau menentukan penyebabnya. Sebaiknya hubungi tenaga medis agar mendapat penilaian yang sesuai.\n\nJika kondisinya terasa berat atau darurat, segera cari bantuan medis setempat. Jangan mengandalkan jawaban otomatis ini untuk pengobatan."
+        "Untuk keluhan kesehatan, aku tidak bisa memeriksa atau menentukan penyebabnya. Sebaiknya hubungi tenaga medis agar mendapat penilaian yang sesuai.\n\nJika kondisinya terasa berat atau darurat, segera cari bantuan medis setempat. Jangan mengandalkan jawaban otomatis ini untuk pengobatan."
       ],
       "followUps": [
         "Apa saja yang bisa dibantu chat ini?"
@@ -233,7 +233,7 @@
         "bahan murah"
       ],
       "responses": [
-        "Contoh daftar belanja sederhana untuk demo:\n• Beras atau sumber makanan pokok yang biasa kamu makan.\n• Telur, tahu, atau tempe.\n• Sayuran yang tersedia di sekitar tempatmu.\n• Bumbu yang akan dipakai.\n\nTentukan dulu menu dan jumlah porsi, lalu beli sesuai kebutuhan. Cek harga di tempat belanjamu; daftar ini belum menghitung harga nyata."
+        "Ide daftar belanja sederhana:\n• Beras atau sumber makanan pokok yang biasa kamu makan.\n• Telur, tahu, atau tempe.\n• Sayuran yang tersedia di sekitar tempatmu.\n• Bumbu yang akan dipakai.\n\nTentukan dulu menu dan jumlah porsi, lalu beli sesuai kebutuhan. Cek harga di tempat belanjamu; daftar ini belum menghitung harga nyata."
       ],
       "followUps": [
         "Resep sederhana untuk anak kos",
@@ -271,7 +271,7 @@
         "menu sayur"
       ],
       "responses": [
-        "Untuk ide demo tanpa daging, kamu bisa memilih nasi, tumis sayur, dan tahu atau tempe. Resep nasi pecel juga bisa menjadi inspirasi; sesuaikan bahan dan pendampingnya dengan preferensimu.\n\nPeriksa komposisi saus dan bumbu, terutama kalau ada bahan yang perlu kamu hindari."
+        "Untuk ide tanpa daging, kamu bisa memilih nasi, tumis sayur, dan tahu atau tempe. Resep nasi pecel juga bisa menjadi inspirasi; sesuaikan bahan dan pendampingnya dengan preferensimu.\n\nPeriksa komposisi saus dan bumbu, terutama kalau ada bahan yang perlu kamu hindari."
       ],
       "followUps": [
         "Bagaimana mengatur preferensi makanan?"
@@ -292,8 +292,8 @@
         "menu makan"
       ],
       "responses": [
-        "Ini contoh susunan menu demo, bukan harga atau ketersediaan warung sebenarnya:\n\n• Pagi: nasi dan telur, atau makanan pokok yang tersedia.\n• Siang: nasi pecel atau sayur dengan lauk sederhana.\n• Malam: nasi, tahu/tempe, dan sayur.\n\nBuka Cari Makan untuk contoh menu sesuai batas harga, atau Resep Sehat jika ingin memasak. Ada bahan tertentu yang ingin kamu gunakan?",
-        "Alternatif ide demo: gunakan satu bahan untuk beberapa sajian, misalnya telur untuk lauk pagi dan tempe untuk makan siang atau malam.\n\nPadukan dengan makanan pokok dan sayur yang tersedia. Untuk harga, cek lagi di tempat belanjamu. Kamu bisa mencatat setiap pembelian di Anggaran."
+        "Berikut ide susunan menu harian. Sesuaikan dengan bahan, harga, dan ketersediaan di sekitarmu:\n\n• Pagi: nasi dan telur, atau makanan pokok yang tersedia.\n• Siang: nasi pecel atau sayur dengan lauk sederhana.\n• Malam: nasi, tahu/tempe, dan sayur.\n\nBuka Cari Makan untuk contoh menu sesuai batas harga, atau Resep Sehat jika ingin memasak. Ada bahan tertentu yang ingin kamu gunakan?",
+        "Alternatif lainnya: gunakan satu bahan untuk beberapa sajian, misalnya telur untuk lauk pagi dan tempe untuk makan siang atau malam.\n\nPadukan dengan makanan pokok dan sayur yang tersedia. Untuk harga, cek lagi di tempat belanjamu. Kamu bisa mencatat setiap pembelian di Anggaran."
       ],
       "followUps": [
         "Resep sederhana untuk anak kos",
@@ -362,7 +362,7 @@
         "aktivitas fisik"
       ],
       "responses": [
-        "Untuk rutinitas demo, mulai dari kegiatan sederhana yang nyaman, misalnya jalan santai di sela jadwal kuliah.\n\nBuka Aktivitas → Gerak untuk melihat jalan santai dan peregangan. Sesuaikan waktu serta durasinya di Atur jadwal. Tandai setelah selesai; kamu boleh menyesuaikan rutinitas dengan kemampuan dan kondisimu."
+        "Untuk rutinitas harian, mulai dari kegiatan sederhana yang nyaman, misalnya jalan santai di sela jadwal kuliah.\n\nBuka Aktivitas → Gerak → Tambah aktivitas untuk menambahkan olahraga pilihanmu, seperti gym, jalan sore, atau silat. Atur nama, kategori, jam, durasi, dan catatannya. Tandai setelah selesai; kamu boleh menyesuaikan rutinitas dengan kemampuan dan kondisimu."
       ],
       "followUps": [
         "Bagaimana melakukan peregangan saat kuliah?",
@@ -393,7 +393,7 @@
         "jadwal harian"
       ],
       "responses": [
-        "Contoh alur harian untuk demo:\n\n1. Tentukan tiga waktu makan yang cocok dengan jadwal kuliah.\n2. Catat minum melalui Aktivitas → Minum.\n3. Sisipkan jalan santai atau jeda bergerak yang nyaman.\n4. Catat pembelian makanan agar anggaran terlihat.\n5. Isi check-in suasana hati jika ingin.\n\nSemua jadwal bisa kamu sesuaikan. Mulai dari satu kebiasaan dulu juga boleh."
+        "Ide alur harian yang bisa kamu sesuaikan:\n\n1. Atur waktu makan yang cocok dengan jadwal kuliah.\n2. Catat minum melalui Aktivitas → Minum.\n3. Sisipkan jalan santai atau jeda bergerak yang nyaman.\n4. Catat pembelian makanan agar anggaran terlihat.\n5. Isi check-in suasana hati jika ingin.\n\nSemua jadwal bisa kamu sesuaikan. Mulai dari satu kebiasaan dulu juga boleh."
       ],
       "followUps": [
         "Bagaimana mengatur pengingat?",
@@ -444,7 +444,7 @@
         "kewalahan"
       ],
       "responses": [
-        "Terima kasih sudah cerita. Untuk sekarang, pilih satu hal kecil yang terasa mungkin dilakukan, misalnya beristirahat sejenak atau menghubungi orang yang kamu percaya.\n\nKamu tidak harus menyelesaikan semua target hari ini. Jika perasaan ini terus mengganggu kegiatanmu, pertimbangkan mencari dukungan profesional. Chat demo ini hanya punya respons contoh, belum bisa memahami kondisimu secara menyeluruh."
+        "Terima kasih sudah cerita. Untuk sekarang, pilih satu hal kecil yang terasa mungkin dilakukan, misalnya beristirahat sejenak atau menghubungi orang yang kamu percaya.\n\nKamu tidak harus menyelesaikan semua target hari ini. Jika perasaan ini terus mengganggu kegiatanmu, pertimbangkan mencari dukungan profesional. Aku tidak bisa menilai kondisimu secara menyeluruh lewat percakapan ini."
       ]
     },
     {
@@ -469,7 +469,7 @@
         "bahan yang dihindari"
       ],
       "responses": [
-        "Buka Profil → Preferensi makanan untuk mengatur jenis makanan dan bahan yang ingin dihindari.\n\nUntuk contoh menu dari warung, tetap periksa komposisinya sendiri. Preferensi pada demo tidak menjamin menu aman untuk alergi."
+        "Buka Profil → Preferensi makanan untuk mengatur jenis makanan dan bahan yang ingin dihindari.\n\nUntuk contoh menu dari warung, tetap periksa komposisinya sendiri. Pengaturan preferensi tidak menjamin menu aman untuk alergi."
       ],
       "followUps": [
         "Ada menu tanpa daging?"
@@ -501,7 +501,7 @@
         "ai sungguhan"
       ],
       "responses": [
-        "Aku asisten demo SEPIRING. Untuk versi ini, jawabanku berasal dari kumpulan contoh dalam file JSON dan pencocokan kata kunci, bukan model AI sungguhan.\n\nAku bisa membantu simulasi uang makan, menunjukkan fitur aplikasi, serta memberi ide menu dan rutinitas."
+        "Aku asisten SEPIRING untuk menemani kamu mengatur uang makan dan rutinitas harian.\n\nAku bisa membantu simulasi uang makan, menunjukkan fitur aplikasi, serta memberi ide menu dan rutinitas."
       ]
     },
     {
@@ -516,7 +516,7 @@
         "mulai"
       ],
       "responses": [
-        "Aku bisa bantu beberapa hal untuk demo:\n\n• Simulasi dana makan, misalnya “200 ribu untuk 7 hari”.\n• Ide menu dan resep sederhana.\n• Cara mencatat belanja dan melihat rekap.\n• Jadwal makan, minum, dan gerak.\n\nMau mulai dari yang mana?"
+        "Aku bisa membantu beberapa hal:\n\n• Simulasi dana makan, misalnya “200 ribu untuk 7 hari”.\n• Ide menu dan resep sederhana.\n• Cara mencatat belanja dan melihat rekap.\n• Jadwal makan, minum, dan gerak.\n\nMau mulai dari yang mana?"
       ],
       "followUps": [
         "200 ribu untuk 7 hari",
