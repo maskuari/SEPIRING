@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-13",
+  "browser": "Microsoft Edge Chromium, automated desktop with mobile viewports; no physical Android installation performed",
+  "manifestErrors": [],
+  "installabilityErrors": [],
+  "realBeforeInstallPromptObserved": true,
+  "icons": [
+    {
+      "file": "app-icon-192.png",
+      "width": 192,
+      "height": 192,
+      "format": "png"
+    },
+    {
+      "file": "app-icon-512.png",
+      "width": 512,
+      "height": 512,
+      "format": "png"
+    },
+    {
+      "file": "app-icon-maskable-512.png",
+      "width": 512,
+      "height": 512,
+      "format": "png"
+    },
+    {
+      "file": "apple-touch-icon.png",
+      "width": 180,
+      "height": 180,
+      "format": "png"
+    }
+  ],
+  "responsive": [
+    {
+      "width": 320,
+      "page": "beranda",
+      "overflow": false,
+      "installVisible": true,
+      "buttonBounds": {
+        "x": 184.703125,
+        "y": 29.5,
+        "width": 70.296875,
+        "height": 34,
+        "top": 29.5,
+        "right": 255,
+        "bottom": 63.5,
+        "left": 184.703125
+      }
+    },
+    {
+      "width": 320,
+      "page": "profil",
+      "overflow": false,
+      "installVisible": true
+    },
+    {
+      "width": 390,
+      "page": "beranda",
+      "overflow": false,
+      "installVisible": true,
+      "buttonBounds": {
+        "x": 248.703125,
+        "y": 29.5,
+        "width": 70.296875,
+        "height": 34,
+        "top": 29.5,
+        "right": 319,
+        "bottom": 63.5,
+        "left": 248.703125
+      }
+    },
+    {
+      "width": 390,
+      "page": "profil",
+      "overflow": false,
+      "installVisible": true
+    },
+    {
+      "width": 1440,
+      "page": "beranda",
+      "overflow": false,
+      "installVisible": true,
+      "buttonBounds": {
+        "x": 1179.703125,
+        "y": 135,
+        "width": 70.296875,
+        "height": 34,
+        "top": 135,
+        "right": 1250,
+        "bottom": 169,
+        "left": 1179.703125
+      }
+    },
+    {
+      "width": 1440,
+      "page": "profil",
+      "overflow": false,
+      "installVisible": true
+    }
+  ],
+  "verified": [
+    "service worker installs and controls built app",
+    "offline reload works with recipe photo and JSON chat catalog",
+    "manual install guidance opens",
+    "deferred native prompt called once and cleared after dismissal",
+    "install UI hidden after appinstalled event",
+    "release waits until old app windows close",
+    "old release caches removed after new activation",
+    "localStorage survives worker updates"
+  ],
+  "errors": []
+}

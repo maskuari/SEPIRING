@@ -157,3 +157,14 @@ dialog.is-closing::backdrop{animation:backdrop-out 140ms ease forwards}
  .nav-item.active .icon{animation:nav-settle 520ms var(--ease-out)}
  @keyframes nav-settle{0%{transform:translateY(2px) scale(.88)}55%{transform:translateY(-3px) scale(1.1)}100%{transform:translateY(-1px) scale(1)}}
 }
+
+/* Installation stays within the existing header and profile flow. */
+.install-compact{display:flex;align-items:center;gap:5px;margin-left:auto;margin-right:10px;padding:7px 10px;border:1px solid #c9e3d2;border-radius:20px;background:#e7f4eb;color:#176f4e;font-size:10px;font-weight:700;min-height:44px}
+.install-compact .icon{width:15px;height:15px}
+.install-card{display:flex;width:100%;align-items:center;gap:12px;text-align:left;padding:16px;margin-top:16px;color:var(--ink);border:1px solid #dce9df}
+.install-card>.icon{width:25px;height:25px;color:var(--green);flex-shrink:0}
+.install-card>span:first-of-type{flex:1}.install-card strong{display:block;font-size:13px}.install-card small{display:block;font-size:10px;font-weight:400;line-height:1.6;color:#80998b;margin-top:5px}
+.install-benefits{padding:14px;border-radius:12px;background:#edf7ef;margin-top:16px}.install-benefits strong{font-size:12px}.install-benefits p{font-size:11px;margin:6px 0 0}
+.install-compact[hidden],.install-card[hidden]{display:none!important}
+@media(hover:hover){.install-compact:hover,.install-card:hover{background:#e1f1e6;border-color:#9ec8ad}}
+@media(display-mode:standalone){[data-install-entry]{display:none!important}}

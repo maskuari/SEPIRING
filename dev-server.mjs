@@ -8,7 +8,7 @@ const runtime=globalThis.process,env=runtime?.env||{};
 for(const name of ['.env.local','.env']){
  try{for(const line of (await readFile(path.join(root,name),'utf8')).split(/\r?\n/)){const match=line.match(/^\s*([A-Z_][A-Z0-9_]*)\s*=\s*(.*?)\s*$/);if(match&&env[match[1]]===undefined){let value=match[2];if((value.startsWith('"')&&value.endsWith('"'))||(value.startsWith("'")&&value.endsWith("'")))value=value.slice(1,-1);env[match[1]]=value;}}}catch(error){if(error.code!=='ENOENT')throw error;}
 }
-const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.ttf':'font/ttf','.json':'application/json','.txt':'text/plain; charset=utf-8'};
+const mime={'.webmanifest':'application/manifest+json; charset=utf-8','.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.webp':'image/webp','.ttf':'font/ttf','.json':'application/json','.txt':'text/plain; charset=utf-8'};
 export function createDevServer({chat=createChatService({env})}={}){
  return http.createServer(async(req,res)=>{
   try{

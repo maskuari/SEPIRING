@@ -12,7 +12,7 @@ File index.html juga dapat dibuka langsung. Server lokal lebih disarankan agar p
 
 ## Hosting demo
 
-Jalankan **npm run build**, lalu unggah **isi folder dist/** ke hosting statis, misalnya melalui unggah manual pada hosting pilihanmu. Seluruh fitur demo, termasuk jawaban chat JSON, berjalan tanpa backend AI dan tanpa API key. Lihat **AI-SETUP.md** untuk mengubah katalog jawaban. File index.html berada tepat di root dist. Rute menggunakan hash (#), sehingga tidak memerlukan aturan rewrite server. Proyek belum diterbitkan ke hosting.
+Jalankan **npm run build**, lalu unggah **isi folder dist/** ke hosting statis, misalnya melalui unggah manual pada hosting pilihanmu. Seluruh fitur demo, termasuk jawaban chat JSON, berjalan tanpa backend AI dan tanpa API key. Lihat **AI-SETUP.md** untuk mengubah katalog jawaban. File index.html berada tepat di root dist. Rute menggunakan hash (#), sehingga tidak memerlukan aturan rewrite server. Konfigurasi Vercel tersedia di vercel.json: preset Other, build npm run build, output dist.
 
 ## Tanya AI — demo JSON
 
@@ -43,7 +43,7 @@ Lihat **ASET-DIBUTUHKAN.md** untuk pemetaan aset, sumber pencarian, dan prompt g
 
 ## Tampilan dan interaksi
 
-Tipografi judul dan angka menyesuaikan layar HP mulai 320 piksel. Perpindahan halaman memakai fade/slide singkat, kartu muncul bertahap, indikator navigasi bergeser, dan tombol/kartu merespons sentuhan serta hover. Dialog memiliki transisi buka/tutup. Gerakan mengikuti preferensi reduced motion perangkat. Posisi scroll dikembalikan saat kembali ke halaman sebelumnya; mengganti filter atau mencentang kebiasaan tidak melempar pengguna ke atas halaman.
+Tipografi judul dan angka menyesuaikan layar HP mulai 320 piksel. Perpindahan halaman memakai fade, gerakan naik dan zoom tipis, kartu muncul bertahap, indikator navigasi bergeser, dan tombol/kartu merespons sentuhan serta hover. Dialog memiliki transisi buka/tutup. Gerakan mengikuti preferensi reduced motion perangkat. Posisi scroll dikembalikan saat kembali ke halaman sebelumnya; mengganti filter atau mencentang kebiasaan tidak melempar pengguna ke atas halaman.
 
 ## Akses aksi utama
 
@@ -58,3 +58,11 @@ Buka **qa/index.html** untuk galeri tangkapan layar. **qa/layout-audit.json** me
 Pengujian dilakukan pada browser Microsoft Edge otomatis dengan viewport seluler dan sentuhan, bukan Android fisik. Halaman panjang, seperti detail resep, dapat digulir; navigasi bawah tetap tersedia. Folder qa dan aset kandidat yang tidak digunakan tidak dimasukkan ke dist.
 
 Pemeriksaan chat JSON terbaru: **qa/chat-demo/index.html** dan **qa/chat-demo/report.json**. Jalankan **npm test** untuk pengujian respons demo. Laporan API lama tersimpan terpisah dan bukan mode aktif saat ini.
+
+## Instal sebagai aplikasi (PWA)
+
+Buka alamat HTTPS hasil deployment di Chrome Android. Gunakan tombol Instal di Beranda saat ditawarkan browser, atau Profil → Instal SEPIRING. Jika prompt otomatis belum tersedia, buka menu ⋮ Chrome → Instal aplikasi / Tambahkan ke layar utama. Buka dari ikon SEPIRING agar tampil sebagai aplikasi tanpa address bar (display standalone). Chrome menentukan kapan prompt tersedia, sehingga tombol instal Beranda tidak selalu muncul pada kunjungan pertama. Profil tetap menyediakan petunjuk.
+
+Manifest, ikon PNG 192/512 dan maskable, serta service worker disertakan dalam dist. Pemasangan memerlukan persetujuan pengguna; website tidak memasang aplikasi otomatis. Dukungan instal di browser/perangkat lain mengikuti menu browser masing-masing. Di iPhone gunakan Safari → Bagikan → Tambahkan ke Layar Utama. Membuka file index.html langsung tetap didukung untuk demo, tetapi instal/offline app shell membutuhkan HTTPS atau localhost.
+
+Setelah pemuatan pertama dan cache selesai, seluruh halaman demo, aset, dan chat JSON dapat dibuka ulang tanpa internet. Data catatan tetap di localStorage perangkat tersebut. Ini tidak menambah sinkronisasi atau notifikasi latar belakang. Cache hanya menyimpan file aplikasi yang diizinkan, bukan endpoint API atau situs luar. Build menghasilkan versi cache dari hash konten; pembaruan menunggu semua jendela/tab SEPIRING lama ditutup, lalu berlaku pada pembukaan berikutnya, tanpa memuat ulang formulir yang sedang diedit.
