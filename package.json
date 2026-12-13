@@ -9,6 +9,6 @@
     "test:api": "node tests/chat.test.mjs"
   },
   "engines": {
-    "node": ">=22"
+    "node": "22.x"
   }
 }
